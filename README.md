@@ -1,8 +1,8 @@
-# 🔢 4-bit ALU in Verilog
+# 4-bit ALU in Verilog
 
-My first RTL project, built with open-source tools on an ARM64 laptop.
+My first RTL project, built with open-source tools.
 
-## ⚙️ Operations
+## Operations
 | op | Operation |
 |----|-----------|
 | 00 | ADD |
@@ -10,10 +10,10 @@ My first RTL project, built with open-source tools on an ARM64 laptop.
 | 10 | AND |
 | 11 | OR |
 
-## 🛠️ Flow
+## Flow
 Verilator → Icarus Verilog → GTKWave → Yosys
 
-## ✅ Sample results
+## Sample results
 | a | b | op | y | carry |
 |---|---|----|---|-------|
 | 7 | 5 | ADD | 12 | 0 |
@@ -22,7 +22,7 @@ Verilator → Icarus Verilog → GTKWave → Yosys
 
 Synthesis: 74 generic cells
 
-## ▶️ Run it
+## Run it
 ```
 mkdir -p sim
 iverilog -o sim/alu.out rtl/alu.v tb/alu_tb.v
